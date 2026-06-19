@@ -29,7 +29,8 @@ export function Hero() {
 
         <div className="flex flex-wrap justify-center gap-4">
           <a
-            href="#contact"
+            href="/CV/Yohendry%20Amador%20CV.pdf"
+            download
             className="flex items-center gap-2 rounded-xl bg-primary px-8 py-4 font-heading text-base font-medium text-on-primary transition-all hover:bg-primary-container"
           >
             <Download className="size-5" />
